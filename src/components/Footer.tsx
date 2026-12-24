@@ -23,6 +23,7 @@ export const Footer: React.FC<FooterProps> = ({
     { id: 'home', label: 'Home' },
     { id: 'services', label: 'Services & Pricing' },
     { id: 'work', label: 'Case Studies & Samples' },
+    { id: 'tools', label: 'Free Audit Tools' },
     { id: 'about', label: 'About & Framework' },
     { id: 'contact', label: 'Start a Project' },
   ];

@@ -116,15 +116,15 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate, onNotify }) =>
                   About {BRAND.name} · {BRAND.role}
                 </p>
                 <h1 className="mb-6 font-display text-[clamp(2.25rem,4.6vw,3.9rem)] leading-[1.06] font-semibold tracking-tight text-[var(--t-text)]">
-                  Bridging the gap between{' '}
-                  <span className="text-shimmer">search algorithms</span>, sub-2s
-                  code, and human conversions.
+                  Connecting smart{' '}
+                  <span className="text-shimmer">SEO strategy</span>, fast websites,
+                  and clear copy that converts.
                 </h1>
                 <p className="mb-8 max-w-[64ch] text-base leading-relaxed text-[var(--t-text-soft)] sm:text-lg">
-                  Five years of hands-on organic search execution and SEO-first web
-                  development across healthcare, SaaS, Web3, and local service brands.
-                  Zero agency fluff, just deliberate growth engineering from one person
-                  accountable for the outcome.
+                  Five years of hands-on search optimization and performance-focused
+                  web development across healthcare, SaaS, Web3, and local service
+                  brands. No agency layers, just focused execution from one person
+                  accountable for the results.
                 </p>
               </div>
 
@@ -378,7 +378,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate, onNotify }) =>
                 Daily Production Stack
               </p>
               <h2 className="font-display text-3xl font-semibold tracking-tight text-[var(--t-text)]">
-                SEO diagnostics meets clean frontend engineering
+                SEO diagnostics meet clean web development
               </h2>
             </div>
 

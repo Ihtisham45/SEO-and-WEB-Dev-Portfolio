@@ -133,7 +133,7 @@ const CORE_CAPABILITIES = [
     figureLabel: 'Interactive code formatter aligning crooked markup into clean semantic structure',
     figureCaption: 'Semantic build & WebP',
     whoFor: 'Founders launching fast landing pages or rescuing bloated WordPress sites.',
-    desc: 'Great SEO fails on sluggish templates. I build responsive HTML, Tailwind CSS, React, and WordPress sites engineered from line one for sub-2s speed and clean indexing.',
+    desc: 'Great SEO fails on sluggish templates. I build responsive HTML, Tailwind CSS, React, and WordPress websites designed from the ground up to load in under two seconds and index cleanly in search.',
     deliverables: [
       'Mobile-first responsive frontend or WordPress build',
       'Automated WebP image pipeline & server caching',
@@ -277,16 +277,17 @@ export const HomePage: React.FC<HomePageProps> = ({
                 </p>
 
                 <h1 className="mb-6 font-display text-[clamp(2.45rem,4.9vw,4.6rem)] leading-[1.03] font-semibold tracking-tight text-[var(--t-text)]">
-                  Turn slow sites and silent search traffic into{' '}
-                  <span className="text-shimmer">compounding buyer leads.</span>
+                  Turn slow websites and low search traffic into{' '}
+                  <span className="text-shimmer">consistent leads.</span>
                 </h1>
 
                 <p className="mb-7 max-w-[64ch] text-base leading-relaxed text-[var(--t-text-soft)] sm:text-lg">
-                  Most businesses burn months paying an agency for vague reports,
-                  a writer who ignores search intent, and a developer who breaks
-                  Core Web Vitals. I own all three directly, shipping high-converting
-                  SEO content, DA 8 → 32 authority, and sub-1.6s web builds you
-                  can verify in real PDF reports.
+                  Most businesses waste months paying an agency for vague reports,
+                  a writer who misses search intent, and a developer who slows
+                  down Core Web Vitals. I handle all three directly, delivering
+                  search-focused content, stronger domain authority (DA 8 to 32),
+                  and fast websites loading in under 2 seconds, all backed by real
+                  PDF reports.
                 </p>
 
                 <div className="mb-8 flex flex-wrap items-center gap-4">
@@ -977,7 +978,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                 How We Ship
               </p>
               <h2 className="mb-4 font-display text-3xl font-semibold tracking-tight text-[var(--t-text)] sm:text-4xl">
-                From messy audit to compounding rankings in four structured weeks
+                From initial site audit to steady ranking growth in four weeks
               </h2>
               <p className="mb-6 text-sm leading-relaxed text-[var(--t-text-soft)] sm:text-base">
                 Every engagement follows a transparent weekly rhythm so you always

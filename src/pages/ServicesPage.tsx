@@ -110,14 +110,14 @@ const ENGAGEMENT_TRACKS: {
   {
     id: 'build',
     tab: '03. SEO-First Web Build',
-    title: 'Launch a sub-2s site engineered to rank from day one',
+    title: 'Launch a fast website built to rank from day one',
     price: 'From $300 build',
     timeline: '5-14 Days Delivery',
     bestFor: 'Founders launching high-converting pages or replacing bloated WordPress themes.',
     summary:
       'Clean responsive HTML, Tailwind CSS, React, or streamlined WordPress websites built together with conversion copy, WebP media pipelines, caching, and Search Console tracking.',
     included: [
-      'Responsive desktop & mobile build tuned for sub-2s LCP',
+      'Responsive desktop & mobile build loading in under 2 seconds',
       'Conversion-focused H1-H3 copy hierarchy and clear CTA flows',
       'Automated WebP image optimization, minification & browser caching',
       'HTTPS verification, XML sitemap, robots.txt, GA4 & GSC setup',
@@ -233,10 +233,10 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({
                   <span className="text-shimmer">rank, load fast & convert</span>
                 </h1>
                 <p className="mb-8 max-w-[64ch] text-base leading-relaxed text-[var(--t-text-soft)] sm:text-lg">
-                  Every deliverable is built around commercial buyer intent,
-                  measurable speed gains, and zero-fluff execution. Start with a
-                  focused 7-day audit, an article sprint, or a full sub-2s web
-                  build directly with the strategist doing the work.
+                  Every deliverable is built around clear search intent,
+                  measurable speed gains, and straightforward execution. Start with a
+                  7-day audit, a batch of SEO articles, or a fast website build,
+                  working directly with the person doing the work.
                 </p>
 
                 <div className="mb-8 flex flex-wrap items-center gap-4">
@@ -891,7 +891,7 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({
               Execution Process
             </p>
             <h2 className="font-display text-3xl font-semibold tracking-tight text-[var(--t-text)]">
-              From brief to Page 1 in four steps
+              From brief to ranking in four steps
             </h2>
           </div>
 

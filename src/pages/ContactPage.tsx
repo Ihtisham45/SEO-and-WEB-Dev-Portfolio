@@ -28,8 +28,8 @@ export const ContactPage: React.FC<ContactPageProps> = ({
               Start an SEO or Web Dev Project
             </p>
             <h1 className="mb-4 font-display text-[clamp(2.3rem,4.5vw,3.8rem)] leading-[1.08] font-semibold tracking-tight text-[var(--t-text)]">
-              Turn your website into a{' '}
-              <span className="gradient-brand-text">faster ranking engine</span>
+              Build a faster website that{' '}
+              <span className="gradient-brand-text">ranks and converts</span>
             </h1>
             <p className="max-w-[66ch] text-base leading-relaxed text-[var(--t-text-soft)] sm:text-lg">
               Configure your deliverable below or message directly on WhatsApp.

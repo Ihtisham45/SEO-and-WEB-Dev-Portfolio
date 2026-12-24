@@ -33,6 +33,7 @@ import { ThemeSwitcher } from './components/ThemeSwitcher';
 import { HomePage } from './pages/HomePage';
 import { ServicesPage } from './pages/ServicesPage';
 import { WorkPage } from './pages/WorkPage';
+import { ToolsPage } from './pages/ToolsPage';
 import { AboutPage } from './pages/AboutPage';
 import { ContactPage } from './pages/ContactPage';
 
@@ -52,6 +53,11 @@ const ROUTE_SEO: Record<RouteId, { title: string; description: string }> = {
     description:
       'Explore audited SEO and speed results including CarnivalCruiseHub (7s→1.56s, 100 Desktop PSI), EMRChains (DA 8→32), ChooseMaid Local SEO, and published writing samples.',
   },
+  tools: {
+    title: `Free SEO & Website Audit Tools | ${BRAND.name}`,
+    description:
+      'Run free third-party website audits in one click: Google PageSpeed, backlink checker, plagiarism check, schema validator, SSL test, security headers, plus live SERP and copy analyzers.',
+  },
   about: {
     title: `About Muhammad Ihtisham | SEO & Web Engineering Framework`,
     description:
@@ -66,7 +72,13 @@ const ROUTE_SEO: Record<RouteId, { title: string; description: string }> = {
 
 function parseRouteFromHash(): RouteId {
   const raw = window.location.hash.replace(/^#\/?/, '').toLowerCase();
-  if (raw === 'services' || raw === 'work' || raw === 'about' || raw === 'contact') {
+  if (
+    raw === 'services' ||
+    raw === 'work' ||
+    raw === 'tools' ||
+    raw === 'about' ||
+    raw === 'contact'
+  ) {
     return raw;
   }
   return 'home';
@@ -248,6 +260,13 @@ export default function App() {
             <WorkPage
               onOpenSample={setSelectedSample}
               onStartOrder={startOrder}
+            />
+          )}
+          {route === 'tools' && (
+            <ToolsPage
+              onNavigate={navigate}
+              onStartOrder={startOrder}
+              onNotify={notify}
             />
           )}
           {route === 'about' && <AboutPage onNavigate={navigate} onNotify={notify} />}

@@ -274,6 +274,7 @@ export const IntroGate: React.FC<IntroGateProps> = ({
             [
               { id: 'services', label: 'Services' },
               { id: 'work', label: 'Case Studies' },
+              { id: 'tools', label: 'Tools' },
               { id: 'about', label: 'About' },
               { id: 'contact', label: 'Order' },
             ] as { id: RouteId; label: string }[]

@@ -1,4 +1,4 @@
-export type RouteId = 'home' | 'services' | 'work' | 'about' | 'contact';
+export type RouteId = 'home' | 'services' | 'work' | 'tools' | 'about' | 'contact';
 export type WritingMode = 'human' | 'ai-assisted' | 'flexible';
 
 export const BRAND = {
@@ -30,6 +30,7 @@ export const NAV_ITEMS: NavItem[] = [
   { id: 'home', label: 'Home' },
   { id: 'services', label: 'Services' },
   { id: 'work', label: 'Case Studies' },
+  { id: 'tools', label: 'Tools' },
   { id: 'about', label: 'About' },
 ];
 
@@ -234,7 +235,7 @@ export const SERVICES: ServiceItem[] = [
     category: 'Technical SEO',
     title: 'Technical SEO & Speed Audit',
     shortDesc:
-      'Eliminate crawl waste, fix redirect chains, deploy JSON-LD schema markup, and accelerate PageSpeed toward sub-1.6s LCP.',
+      'Fix crawl errors and redirect chains, add JSON-LD schema markup, and improve PageSpeed toward load times under 2 seconds.',
     fullDesc:
       'Built for websites losing rankings to slow mobile load times, indexation errors, or weak structured data. You receive both plain-language executive priorities and developer-ready tickets.',
     turnaround: '5-7 Days',
@@ -356,7 +357,7 @@ export const SERVICES: ServiceItem[] = [
     category: 'Web Development',
     title: 'SEO-First Web Development',
     shortDesc:
-      'Custom responsive websites, high-speed landing pages, and WordPress builds engineered from line one for sub-2s speed and Page 1 indexing.',
+      'Custom responsive websites, fast landing pages, and WordPress builds designed from the ground up to load in under two seconds and index cleanly.',
     fullDesc:
       'Design and SEO fail when built in silos. I develop clean, semantic, mobile-first websites using modern HTML, CSS/Tailwind, JavaScript/React, and optimized WordPress setups, baking in Core Web Vitals, WebP media pipelines, caching, and structured JSON-LD schema from day one.',
     turnaround: '5-14 Days',
@@ -1058,7 +1059,7 @@ export const SPRINT_ROADMAP: SprintWeek[] = [
   {
     week: 'Week 03',
     title: 'Intent-Led Content & SEO-First Build',
-    outcome: 'Publish pages engineered to out-read competitors on desktop and convert on mobile.',
+    outcome: 'Publish pages that are clearer than competitors on desktop and easy to use on mobile.',
     deliverables: [
       'Approved H1-H4 outlines shipped as publication-ready drafts or responsive builds',
       'CTR-sharp title tags, meta descriptions, comparison blocks & contextual CTAs',
